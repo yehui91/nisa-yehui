@@ -1,0 +1,28 @@
+NiSA 启动器 修改版（小屏 1024×600）版本归档
+归档时间：2026-12-26 13:07
+
+【当前车机/模拟器最终装机版】
+NiSA_1.0.3-yehui-compact.apk   （2026-12-26 11:26，503,961 B，md5 60ae0c9f3904e1d4dc09d4105ae8e5a0）
+- 版本号显示 1.0.3-yehui / versionCode 16（原版 1.0.3 之后的个人修改版）
+- 包含：天气区级优先+15分钟刷新、CHANGELOG 合并、车速音量默认开启、滞回阈值对齐原版（15/35/55/75/95/115 km/h）、修复行车中桌面进程重启导致音量重复叠加（持久化 svLastBoost/svAppliedDelta，sv_trace.txt 记录）
+- 高德 9.1 播报导致音乐变大/暂停属车机音频策略，未改
+
+【历史修改版（按时间先后）】
+NiSA_1.0.3-compact.apk   2026-12-25 22:11  521,321 B  md5 c9283759fabb034e6e1377f532149ff7  （首个紧凑小屏版）
+NiSA_1.0.4-compact.apk   2026-12-25 22:21  525,553 B  md5 28b2b1a8b2e4fb3586e80f4c5d37db63
+NiSA_1.0.5-compact.apk   2026-12-25 22:26  526,404 B  md5 0628502b16310edd0b16c6e701f28e76
+NiSA_1.0.6-compact.apk   2026-12-25 23:20  494,060 B  md5 7c68e632bd70661d88c35114aa7b7c34
+NiSA_1.0.7-compact.apk   2026-12-25 23:26  494,154 B  md5 dace67f51628acce5b29092809e328ff
+NiSA_1.0.8-compact.apk   2026-12-25 23:37  495,691 B  md5 f41af7426bff42ab661aebc0611269ec
+NiSA_1.0.9-compact.apk   2026-12-25 23:59  499,286 B  md5 f793fd5967b340901870a9e0c71e1bd0
+NiSA_1.1.0-compact.apk   2026-12-26 00:17  502,925 B  md5 97051c5e2401c37159dd943f11afc150
+NiSA_1.1.1-compact.apk   2026-12-26 00:32  503,372 B  md5 d593fc6c5a01ca4f7edbfe26c321512c
+NiSA_1.1.2-compact.apk   2026-12-26 00:39  503,961 B  md5 3d51fa9db938df915d26f8ff911bf930
+NiSA_1.1.3-compact.apk   2026-12-26 00:54  504,471 B  md5 b2f011525f9b000721b7895d7e1084e3
+NiSA_1.1.4-compact.apk   2026-12-26 00:57  503,851 B  md5 71db4d609d2da32cd31b22f74212d820
+NiSA_1.1.5-compact.apk   2026-12-26 09:37  504,013 B  md5 9e9f885272027c07253565faeec7ccb2
+
+说明：
+- 1.1.x 为中间修改版（版本号重排后并入 1.0.3-yehui 作为最终发布版）。
+- 桌面原有的 NisaLauncher_v1.0.3.apk 为原作者原版，未放入本文件夹。
+- 源码：D:/WorkBuddyData/WorkBuddy/2026-12-25-20-35-05/NiSA-Launcher/
